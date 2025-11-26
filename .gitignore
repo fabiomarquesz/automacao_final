@@ -1,0 +1,23 @@
+# Extensões de imagens
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.tif
+*.psd
+*.raw
+*.svg
+*.ico
+*.heic
+*.webp
+*.avif
+*.exr
+*.jp2
+*.j2k
+*.jpf
+*.jpx
+*.jpm
+*.mj2
+*.eps
